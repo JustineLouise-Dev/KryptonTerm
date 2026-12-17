@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content" android:layout_height="wrap_content"
+    android:layout_marginStart="4dp" android:layout_marginEnd="4dp" android:orientation="vertical"
+    android:gravity="center_horizontal" android:clickable="true" android:focusable="false">
+    <ImageView android:id="@+id/navIcon" android:layout_width="38dp" android:layout_height="38dp" android:padding="9dp"
+        android:background="@drawable/bg_dock_tile" android:tint="@color/nav_tint" />
+    <View android:layout_width="4dp" android:layout_height="4dp" android:layout_marginTop="3dp"
+        android:background="@drawable/bg_dock_dot" />
+</LinearLayout>
